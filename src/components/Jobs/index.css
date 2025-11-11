@@ -1,0 +1,22 @@
+.search-container {
+  height: max-content;
+  align-items: center;
+}
+.search-bar {
+  background: none;
+  border: 1px solid white;
+  color: white;
+  padding: 10px;
+  width: 80%;
+  outline: none;
+}
+.search-bar::placeholder {
+  color: white;
+}
+.btn {
+  border: 1px solid white;
+  color: white;
+}
+.items {
+  cursor: pointer;
+}

@@ -1,0 +1,12 @@
+.home-conatiner {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-sm-bg.png');
+  background-position: center;
+  background-size: cover;
+  font-family: Bree Serif;
+}
+.desc {
+  width: 50%;
+}
+.job-btn {
+  width: max-content;
+}
